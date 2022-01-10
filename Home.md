@@ -2,7 +2,7 @@ Welcome to the Giwer wiki!
 
 # Giwer keretrendszer és DataStock modul
 
-# Data Stock
+# [Data Stock](data stock.md)
 
 # Workflow
 
