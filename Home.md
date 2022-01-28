@@ -1,3 +1,3 @@
 A Giwer rendszer (GeoImage Workflow Editing Resources) egy képfeldolgozó rendszer, amely űrfelvételek és légi fotók feldolgozására alkalmas. Ez a felhasználói leírás megismertet a rendszer használatával. Először bemutatjuk a főbb funkciókat. Ebben a leírásban a keretrendszert, a DataStock, a Catalog és a WorkflowBuilder alrendszert mutatjuk be. Az ED_18-1-2019-0030 szerződésszámú projekt (Alkalmazásiterület-specifikus nagy megbízhatóságú informatikai megoldások) a Nemzeti Kutatási Fejlesztési és Innovációs Alapból biztosított támogatással, a Tématerületi kiválósági program finanszírozásában valósult meg.
 
-Részletesebb leírás: https://ntbinh.gitbook.io/giwer/
+Részletesebb leírás: [https://ntbinh.gitbook.io/giwer/](https://ntbinh.gitbook.io/giwer/)
